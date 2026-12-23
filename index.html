@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOKA | ყავის ონლაინმაღაზია</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/jquery.min.js"></script>
+  <script defer src="assets/jquery.validate.min.js"></script>
+  <script defer src="js/shop.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/order.js"></script>
+</head>
+<body id="home">
+<header class="wrap">
+  <a class="logo" href="#home"><svg width="32" height="36" viewBox="0 0 32 36" fill="#aa502d"><g transform="rotate(35 16 18)"><ellipse cx="16" cy="18" rx="12" ry="17"/><path d="M16 0C5 15 27 21 16 36" stroke="#fffaf3" stroke-width="2.5" fill="none"/></g></svg>MOKA</a>
+  <nav><a href="#home">მთავარი</a><a href="#shop">ყავა</a><a href="#about">ჩვენ შესახებ</a></nav>
+  <button id="open" aria-label="კალათა"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16l1 15H3L4 7Z"/><path d="M8 10V6a4 4 0 0 1 8 0v4"/></svg><span>კალათა</span><b id="count">0</b></button>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="tag">MOKA COFFEE ROASTERS</div>
+      <h1>შენი დილა<br>იწყება აქ</h1>
+      <a class="btn" href="#shop">აირჩიე ყავა <span>↓</span></a>
+    </div>
+  </section>
+  <section id="shop" class="wrap">
+    <div class="row"><h2>ჩვენი პროდუქცია</h2><small id="results" aria-live="polite"></small></div>
+    <div class="filters">
+      <input id="search" type="search" placeholder="მოძებნე ყავა..." aria-label="ძებნა">
+      <select id="type" aria-label="სახეობა">
+        <option value="">ყველა სახეობა</option><option>არაბიკა</option><option>რობუსტა</option><option>ბლენდი</option>
+      </select>
+      <select id="price" aria-label="ფასი არჩეული ზომით">
+        <option value="">ყველა ფასი</option><option value="1">30 ₾-მდე</option><option value="2">30 – 50 ₾</option><option value="3">50 ₾-ზე მეტი</option>
+      </select>
+      <button id="reset">გასუფთავება</button>
+    </div>
+    <div id="products">იტვირთება…</div>
+  </section>
+  <section id="about"><div class="wrap"><h2>ჩვენ შესახებ</h2>
+    <p>MOKA თბილისში საუკეთესო.</p>
+    <a href="#home">თავში დაბრუნება ↑</a></div>
+  </section>
+</main>
+<dialog aria-labelledby="title">
+  <div class="row"><h2 id="title">კალათა</h2><button id="close" aria-label="დახურვა">×</button></div>
+  <section id="cart">
+    <div id="items"></div>
+    <div id="summary">
+      <p>კოდით <b>MOKA10</b> მიიღებ 10% ფასდაკლებას</p>
+      <form id="coupon" class="row"><input aria-label="ფასდაკლების კოდი" placeholder="პრომოკოდი" id="code"><button class="btn">გამოყენება</button></form>
+      <p id="feedback" role="status"></p>
+      <div class="row"><span>ჯამი</span><span id="subtotal"></span></div>
+      <div class="row"><span>ფასდაკლება</span><span id="discount"></span></div>
+      <h3 class="row">გადასახდელი <span class="total"></span></h3>
+      <button class="btn wide" id="next">შეკვეთის გაფორმება →</button>
+    </div>
+  </section>
+  <form id="order">
+    <label>სახელი და გვარი<input name="fullName" autocomplete="name"></label>
+    <label>ელფოსტა<input type="email" name="email" autocomplete="email"></label>
+    <label>მობილური<input type="tel" name="phone" placeholder="5XX XXX XXX" autocomplete="tel"></label>
+    <label>მიწოდების მისამართი<input name="address" autocomplete="street-address"></label>
+    <p>სასწავლო დემო • შეკვეთა არ იგზავნება</p>
+    <button class="btn wide">დადასტურება <span class="total"></span></button>
+    <button id="back" type="button">← კალათაში დაბრუნება</button>
+  </form>
+  <p id="success"></p>
+</dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>
