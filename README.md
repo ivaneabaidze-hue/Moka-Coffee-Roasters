@@ -29,7 +29,3 @@
 - js/order.js ფორმას ამოწმებს jQuery Validation პლაგინით. fadeIn, fadeOut და slideDown გამოიყენება შეტყობინებებისა და ფორმის გამოსაჩენად.
 - localStorage-ში moka გასაღებით ინახება კალათა და პრომოკოდის სტატუსი. JSON.stringify ობიექტს ტექსტად გარდაქმნის, JSON.parse კი აღადგენს.
 - assets შეიცავს ფოტოებს, Noto Sans Georgian-ს, jQuery 3.7.1-ს, jQuery Validation 1.21.0-ს და ლიცენზიებს.
-
-## გამოქვეყნება და ჩაბარება
-
-შექმენი GitHub რეპოზიტორია და ატვირთე moka საქაღალდის შიგთავსი ისე, რომ index.html მთავარ დონეზე იყოს. Settings → Pages-ში აირჩიე Deploy from a branch, main და /(root). შეინახე და გამოქვეყნების შემდეგ გადაამოწმე საიტი. ჩასაბარებლად დაურთე GitHub-ის რეპოზიტორიისა და გამოქვეყნებული გვერდის ბმულები.
